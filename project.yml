@@ -8,10 +8,10 @@ options:
 packages:
   GoogleMobileAds:
     url: https://github.com/googleads/swift-package-manager-google-mobile-ads.git
-    exactVersion: 13.7.0
+    from: "13.13.0"
   GoogleUserMessagingPlatform:
     url: https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git
-    exactVersion: 3.1.0
+    from: "3.1.0"
 targets:
   Tripory:
     type: application
